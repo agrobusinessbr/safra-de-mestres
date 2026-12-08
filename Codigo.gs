@@ -1,3 +1,4 @@
+/** @OnlyCurrentDoc */
 /* SAFRA DE MESTRES: servidor na Planilha Google
    1. Na planilha: Extensões > Apps Script. Apague o que estiver lá e cole este arquivo inteiro.
    2. Escolha a função "instalar" e clique em Executar. Autorize. As abas são criadas sozinhas.
